@@ -10,7 +10,7 @@ sidebar:
 ---
 # Aplicaciones y cursos para entornos académicos
 
-[Curso básico para iniciarse en los estudios fonéticos. Incluye cuestiones de acústica, articulatoria, audición, percepción. Abarca segmentos y suprasegmentos (https://www.domingo-roman.net/cursos/curso-básico-de-fonetica/0_00_introduccion)  
+[Curso básico para iniciarse en los estudios fonéticos. Incluye cuestiones de acústica, articulatoria, audición, percepción. Abarca segmentos y suprasegmentos] (https://www.domingo-roman.net/cursos/curso-básico-de-fonetica/0_00_introduccion)  
  
     
 <br/>
