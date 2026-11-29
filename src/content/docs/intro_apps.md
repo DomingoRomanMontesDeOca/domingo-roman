@@ -9,20 +9,16 @@ sidebar:
   order: 0
 ---
 # Aplicaciones y cursos para entornos académicos
-  <Card title="Para la educación superior" icon="pencil">
-    <div style="margin-top: 0.8rem;">
-    <a href="https://www.domingo-roman.net/cursos/curso-básico-de-fonetica/0_00_introduccion">
-      <br/> Curso básico para iniciarse en los estudios fonéticos. Incluye cuestiones de 
-      <br/> acústica, articulatoria, audición, percepción. Abarca segmentos y suprasegmentos.
-    </a>
-    </div>
-<br />
-    <div style="margin-top: 0.8rem;">
+
+[Curso básico para iniciarse en los estudios fonéticos. Incluye cuestiones de acústica, articulatoria, audición, percepción. Abarca segmentos y suprasegmentos (https://www.domingo-roman.net/cursos/curso-básico-de-fonetica/0_00_introduccion)  
+ 
+    
+<br/>
+<div style="margin-top: 0.8rem;">
     <a href="https://www.domingo-roman.net/cursos/curso-de-praat/intro/">
       Usos y funcionalidades del programa Praat
     </a>
-    </div>
-<br/>
+    </div>****
     <div style="margin-top: 0.8rem;">
       <a href="https://doctor-roman.shinyapps.io/portal/">
         Tres aplicaciones para comprender categorías técnicas de las mediciones fonéticas
