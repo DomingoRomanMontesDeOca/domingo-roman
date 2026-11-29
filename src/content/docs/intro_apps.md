@@ -12,7 +12,8 @@ sidebar:
   <Card title="Para la educación superior" icon="pencil">
     <div style="margin-top: 0.8rem;">
     <a href="https://www.domingo-roman.net/cursos/curso-básico-de-fonetica/0_00_introduccion">
-      Curso básico para iniciarse en la disciplina
+      <br/> Curso básico para iniciarse en los estudios fonéticos. Incluye cuestiones de 
+      <br/> acústica, articulatoria, audición, percepción. Abarca segmentos y suprasegmentos.
     </a>
     </div>
 <br />
