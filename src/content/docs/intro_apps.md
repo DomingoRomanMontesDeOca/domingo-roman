@@ -53,6 +53,7 @@ sidebar:
     </div>
   </Card>
 
+# Aplicaciones y cursos para entornos escolares
   <Card title="Recursos para el aprendizaje escolar" icon="pen">
     <a href="https://www.recursosaprendizajecastellano.usach.cl">
       - Ir a Píndaro, Rimas y Categoría acentual
