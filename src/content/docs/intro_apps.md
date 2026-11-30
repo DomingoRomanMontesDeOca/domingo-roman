@@ -3,7 +3,7 @@
 
 ## Cursos para entornos académicos
 
-[Curso básico para iniciarse en los estudios fonéticos. Incluye cuestiones de acústica, articulatoria, audición, percepción. Abarca segmentos y suprasegmentos] (https://www.domingo-roman.net/cursos/curso-básico-de-fonetica/0_00_introduccion)  
+[Curso básico para iniciarse en los estudios fonéticos. Incluye cuestiones de acústica, articulatoria, audición, percepción. Abarca segmentos y suprasegmentos](https://www.domingo-roman.net/cursos/curso-básico-de-fonetica/0_00_introduccion)  
  
 [Usos y funcionalidades del programa Praat](https://www.domingo-roman.net/cursos/curso-de-praat/intro/)
 
