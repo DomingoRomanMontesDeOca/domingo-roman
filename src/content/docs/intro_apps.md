@@ -1,12 +1,12 @@
-
-# Aplicaciones y cursos del Dr. Domingo Román Montes de Oca
+---
+title: Aplicaciones y cursos del Dr. Domingo Román Montes de Oca
+---
 
 ## Cursos para entornos académicos
 
-[Curso básico para iniciarse en los estudios fonéticos. Incluye cuestiones de acústica, articulatoria, audición, percepción. Abarca segmentos y suprasegmentos](https://www.domingo-roman.net/cursos/curso-básico-de-fonetica/0_00_introduccion)  
- 
-[Usos y funcionalidades del programa Praat](https://www.domingo-roman.net/cursos/curso-de-praat/intro/)
+[Curso básico para iniciarse en los estudios fonéticos. Incluye cuestiones de acústica, articulatoria, audición, percepción. Abarca segmentos y suprasegmentos](https://www.domingo-roman.net/cursos/curso-básico-de-fonetica/0_00_introduccion)
 
+[Usos y funcionalidades del programa Praat](https://www.domingo-roman.net/cursos/curso-de-praat/intro/)
 
 ## Aplicaciones para entorno académico
 
@@ -20,11 +20,8 @@
 
 [Síntesis de vocales a partir de armónicos y f0](https://sintesis-de-vocales-por-armonicos.vercel.app/)
 
-
 ## Aplicaciones para entornos escolares
 
 [Píndaro, Rimas y Categoría acentual](https://www.recursosaprendizajecastellano.usach.cl)
 
-[Algoritmo leyes generales de acentuación (versión en prueba)]() 
-
-
+[Algoritmo leyes generales de acentuación (versión en prueba)](https://ortograf-a-acentual-leyes-generales.vercel.app)
