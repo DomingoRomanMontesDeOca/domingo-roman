@@ -30,7 +30,7 @@ title: Aplicaciones y cursos del Dr. Román
 ## Aplicaciones para entornos escolares
 
 - [Píndaro, Rimas y Categoría acentual](https://www.recursosaprendizajecastellano.usach.cl)
-  Estas tres aplicaciones tienen varios niveles para interactural. *Píndaro* pregunta cuántas sílabas tiene una palabra. *Rimas* pregunta si dos palabras tienen rima o no y si esa rima es asonante o consonante. *Categoría acentual* pregunta si una palabra, en contexto oracional, es grave, aguda, esdrújula, monosílabo (tónico o átono) o bisílabo átono.
+  Estas tres aplicaciones tienen varios niveles para interactuar. *Píndaro* pregunta cuántas sílabas tiene una palabra. *Rimas* pregunta si dos palabras tienen rima o no y si esa rima es asonante o consonante. *Categoría acentual* pregunta si una palabra, en contexto oracional, es grave, aguda, esdrújula, monosílabo (tónico o átono) o bisílabo átono.
 
 - [Algoritmo leyes generales de acentuación (versión en prueba)](https://ortograf-a-acentual-leyes-generales.vercel.app)
   Este algoritmo, *infalible* en palabras de su autor enseña a aplicar preguntas disyuntivas para resolver la acentuación gráfica de las palabras correspondiente a las llamadas *leyes generales*.
