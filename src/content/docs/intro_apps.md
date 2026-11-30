@@ -1,5 +1,5 @@
 ---
-title: Aplicaciones y cursos del Dr. Domingo Román Montes de Oca
+title: Aplicaciones y cursos del Dr. Román
 ---
 
 ## Cursos para entornos académicos
