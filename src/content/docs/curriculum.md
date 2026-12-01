@@ -149,7 +149,7 @@ ______
 
 - Román, Domingo y José Figueroa. (2026). Análisis prosódico de las décimas de Violeta Parra. Hacia el modelo de recitación de la poesía popular chilena, Onomázein 71, DOI 10.7764/onomazein.71.11.
 
-- Román, D. (2026). Propuesta de una categoría de análisis de la melodía de la voz, *Logos* [Aceptado]
+- Román, D. (2026). Propuesta de una categoría de análisis de la melodía de la voz, *Logos* [Ver](https://revistas.userena.cl/logos/article/view/2835)
 
 - Flores, Nicolás y Román, D.(2026).El grado de palatalización de la oclusiva velar sorda: una especificidad del español de Chile, *Estudios de Fonética Experimental*, 53–68. https://doi.org/10.1344/efe-2026-35-53-68. [Ver](https://revistes.ub.edu/index.php/experimentalphonetics/article/view/49464/46042).
 
