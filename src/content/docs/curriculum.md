@@ -32,7 +32,7 @@ Página web personal: https://domingo-roman.net/
 ______
 
 - 2026-2029 Proyecto ANID *Modelos prosódicos de recitación de la poesía métrica en Chile*, investigador responsable.
-- 2025. Programa de colaboración para la investigación científica, con el Colegio Polivalente San Pedro de Quilicura.
+- 2025 Programa de colaboración para la investigación científica, con el Colegio Polivalente San Pedro de Quilicura.
 - 2024 Colaborador del proyecto *Voice of Spanish Poets*, coordinado por la Dra. Valentina Colonna, Marie Skłodowska-Curie European Actions (MSCA), Universidad de Granada.
 - 2024 (-2019) Coordinador del proyecto *Vocales sin fronteras*. México, Colombia, Uruguay y Chile.
 - 2018 (-2007) Coordinador para Chile del proyecto *Atlas Multimedia de Prosodia del Espacio Románico* (AMPER). Proyecto internacional. Coordinación General: Grenoble3, Francia; coordinación para la lengua española, Universitat de Barcelona, España.
