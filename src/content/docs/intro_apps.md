@@ -5,7 +5,7 @@ title: Aplicaciones y cursos del Dr. Román
 ## Cursos para entornos académicos
 
 - [Curso básico para iniciarse en los estudios fonéticos](https://www.domingo-roman.net/cursos/curso-básico-de-fonetica/0_00_introduccion)
-  Las nociones básicas para el estudio fonético de cuestiones segmentales y suprasegmentales. Abarca la perspectiva acústica, articulatoria, audición, percepción. Es un curso pensado para personas que estudias humanidades.
+  Las nociones básicas para el estudio fonético de cuestiones segmentales y suprasegmentales. Abarca la perspectiva acústica, articulatoria, audición, percepción. Es un curso pensado para personas que estudian humanidades.
 
 - [Usos y funcionalidades del programa Praat](https://www.domingo-roman.net/cursos/curso-de-praat/intro/)
   Este programa se ha convertido en el el estándar para los estudios fonéticos. En este curso (aún en construcción) se presentan las bases de su funcionamiento.
