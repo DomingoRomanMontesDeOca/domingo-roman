@@ -242,8 +242,8 @@ ______
 - Principales análisis. Domingo Román. 2026. [Ir](https://doctor-roman.shinyapps.io/portal/)
 - Introducción a cuestiones articulatorias. Domingo Román y Nicolás Flores. 2026. [Ir](https://zonas-articulatorias.vercel.app/)
 - Teoría fuente-filtro aplicada a las vocales del español. Domingo Román. 2026. [Ir](https://fuente-filtro.vercel.app/)
-- Síntesis de vocales a partir de armónicos. Domingo Román. 2026.[Ir](https://sintesis-de-vocales-por-armonicos.vercel.app/)
-
+- Síntesis de vocales a partir de armónicos. Domingo Román. 2026. [Ir](https://sintesis-de-vocales-por-armonicos.vercel.app/)
+- F0 y tono. Domingo Román. 2026. [Ir](https://f0-y-tono.vercel.app)
 
 ### Participación en comités científicos de congresos
 
