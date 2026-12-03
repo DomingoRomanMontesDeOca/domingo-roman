@@ -36,4 +36,4 @@ title: Aplicaciones y cursos del Dr. Román
   - *Categoría acentual* pregunta si una palabra, en contexto oracional, es grave, aguda, esdrújula, monosílabo (tónico o átono) o bisílabo átono.
 
 - [Algoritmo leyes generales de acentuación (versión en prueba)](https://ortograf-a-acentual-leyes-generales.vercel.app)
-  Este algoritmo, *infalible* en palabras de su autor enseña a aplicar preguntas disyuntivas para resolver la acentuación gráfica de las palabras correspondiente a las llamadas *leyes generales*.
+  Este algoritmo, *infalible* en palabras de su autor, enseña a aplicar preguntas disyuntivas para resolver la acentuación gráfica de las palabras cuya acentuación gráfica se resuelve con las llamadas *leyes generales*.
