@@ -148,6 +148,8 @@ ______
 ______
 
 - Román, Domingo y José Figueroa. (2026). Análisis prosódico de las décimas de Violeta Parra. Hacia el modelo de recitación de la poesía popular chilena, Onomázein 71, DOI 10.7764/onomazein.71.11.
+  
+- Figueroa-Martínez Fernanda, Román Domingo, Quezada Camilo, & Villanueva Pía. (In press). Attitudes Toward Severity of Simulated Nasality Among Naive University Students. Journal of Speech, Language, and Hearing Research. https://doi.org/10.1044/2026_JSLHR-25-00574
 
 - Román, D. (2026). Propuesta de una categoría de análisis de la melodía de la voz, *Logos* [Ver](https://revistas.userena.cl/logos/article/view/2835)
 
@@ -158,8 +160,6 @@ ______
 - Ortiz Lira, H. Leonardo Mena y Domingo Román. (2025). Alofonía de /s/ codal ante vocal y pausa en el habla de profesionales de Santiago y sus efectos en la resilabificación. *Logos*, 35, (2). [Aceptado]
 
 - Román, Domingo. (2023). [Golpe a la Universidad](https://analesliteraturachilena.letras.uc.cl/index.php/alch/article/view/71123/54817), *Anales de Literatura Chilena*, Pontificia Universidad Católica de Chile: 317-320.
-  
-- Figueroa-Martínez, Fernanda; Pía Villanueva Bianchini; Domingo Román Montes de Oca. (2023). Simulación de niveles de hipernasalidad con actores entrenados: Una comunicación breve, *CEFAC* (Aceptado).
   
 - Haska, C.; Román, D.; Quezada, C. (2025). Análisis acústico del fonema “ch” en el habla santiaguina. *Onomázein* 69, DOI 10.7764/onomazein.69.02. [Ver](https://onomazein.letras.uc.cl/index.php/onom/article/view/99008)
   
