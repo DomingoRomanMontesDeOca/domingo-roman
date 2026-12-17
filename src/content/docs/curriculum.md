@@ -245,7 +245,9 @@ ______
 - Síntesis de vocales a partir de armónicos. Domingo Román. 2026. [Ir](https://sintesis-de-vocales-por-armonicos.vercel.app/)
 - F0 y tono. Domingo Román. 2026. [Ir](https://f0-y-tono.vercel.app)
 
-### Participación en comités científicos de congresos
+### Participación en comités científicos
+
+- 2026\. Grupo de estudio ANID.
 
 - 2025\. International Conference on Phonetic Variation 2026. Granada, España.
 
